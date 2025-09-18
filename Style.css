@@ -1,0 +1,33 @@
+body{
+    background-color: blue;
+}
+.h1{
+    color: #abbd08;
+    text-align: center;
+    font-style: italic;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.h2{
+    color: black;
+    text-align: center;
+    font-style: italic;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.p{
+    color: #0a0001c4;
+    text-align: left;
+    font-style: italic;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.info{
+    background-color: aliceblue;
+    color: #000;
+    margin: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+    display: block;
+    padding: 12px 24px ;
+    border: #470c0c;
+    border: radius 6px; ;
+    cursor: pointer;
+}
